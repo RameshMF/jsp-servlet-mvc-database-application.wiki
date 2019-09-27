@@ -170,7 +170,7 @@ public class DatabaseFile {
 Note that, the file’s contents will be stored as a byte array in the database.
 # 7. Create a Spring Data Repository - DatabaseFileRepository.java
 Next, we need to create a repository to save files in the database and retrieve them back:
-```
+```java
 package net.javaguides.springboot.fileuploaddownload.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -372,7 +372,7 @@ public class Response {
     }
 }
 ```
-## 11. Custom Exception Classes
+# 11. Custom Exception Classes
 The FileStorageService class throws some exceptions in case of unexpected situations. Following are the definitions of those exception classes (All the exception classes go inside the package net.javaguides.springboot.fileuploaddownload.exception).
 ## FileNotFoundException
 ```java
@@ -396,7 +396,7 @@ public class FileNotFoundException extends RuntimeException {
 }
 ```
 ## FileStorageException
-```
+```java
 package net.javaguides.springboot.fileuploaddownload.exception;
 
 public class FileStorageException extends RuntimeException {
